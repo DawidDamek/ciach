@@ -36,7 +36,6 @@ const pl = {
   notes: [
     ['Kartka to 256 trójkątów', 'Każda oś złożenia przenosi siatkę dokładnie na siebie. Złożenie to więc tablica: który trójkąt leży gdzie i w której warstwie. Wynik porównuje się ze wzorem trójkąt po trójkącie, bez tolerancji.'],
     ['Od ręki kartka jest maską', 'Dowolna linia nie trzyma się siatki. W tym trybie kartka ma 768 × 768 punktów, a warstwy są ich dokładnymi odbiciami. Po cięciu maska zamienia się z powrotem w gładki kontur.'],
-    ['Automat gra we wszystko', 'Skrypt przechodzi w Chrome 36 poziomów myszą, a potem jeszcze raz samą klawiaturą. Wykrył na przykład, że poprawka dla klawiatury zepsuła cięcie myszą na ostrych rogach w 11 poziomach.'],
     ['Mało części', 'TypeScript, Canvas 2D i Web Audio, bez frameworka i silnika gry. Dźwięki nożyczek i papieru powstają w kodzie. Wycinanka na górze tej strony działa na tym samym silniku.'],
   ],
   endDefault: 'Tu pojawi się wzór, który wytniesz na górze strony.',
@@ -80,7 +79,6 @@ const en: typeof pl = {
   notes: [
     ['The sheet is 256 triangles', 'Every fold line maps the grid exactly onto itself, so a fold is just a table: which triangle lies where, and in which layer. The result is compared with the pattern triangle by triangle, with no tolerance.'],
     ['Freehand, the sheet is a mask', 'A free line ignores the grid. In this mode the sheet has 768 × 768 points and the layers are exact reflections of them. After each cut the mask is turned back into a smooth outline.'],
-    ['A script plays everything', 'It goes through all 36 levels in Chrome with a mouse, then again with the keyboard alone. It caught, for example, that a keyboard fix had broken mouse cuts around sharp corners in 11 levels.'],
     ['Few parts', 'TypeScript, Canvas 2D and Web Audio, with no framework or game engine. The scissor and paper sounds are made in code. The sheet at the top of this page runs on the same engine.'],
   ],
   endDefault: 'The pattern you cut at the top of the page will appear here.',
