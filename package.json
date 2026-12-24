@@ -1,0 +1,26 @@
+{
+  "name": "ciach",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "node --test 'tests/*.test.ts'",
+    "playtest": "node tools/playtest.ts && node tools/edgecases.ts && node tools/keyboard.ts && node tools/freehand.ts && node tools/challenges.ts && node tools/site.ts",
+    "press": "node tools/press.ts && node tools/shots.ts",
+    "free-patterns": "node tools/free-patterns.ts",
+    "candidates": "node tools/candidates.ts",
+    "site-shots": "node tools/site-shots.ts",
+    "portfolio": "npm run build && node tools/to-portfolio.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  },
+  "dependencies": {
+    "@fontsource-variable/brygada-1918": "^5.3.1"
+  }
+}
